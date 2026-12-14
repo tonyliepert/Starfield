@@ -1,6 +1,32 @@
 # Starfield
 
-A Windows screensaver: a starship flying through deep space at warp.
+A Windows screensaver: an original starship cruising through deep space at
+warp. It drops out of warp at strange stars, orbits procedurally generated
+planets and docks at space elevators. Everything is drawn and its music
+synthesized by a single C++ program with no installer and no internet access.
+
+| | |
+|---|---|
+| ![Docked at a wheel station above an Earth-like world](docs/station.jpg) | ![Streaking through a starfield at warp](docs/warp.jpg) |
+| *Departing a wheel station* | *At warp* |
+| ![Approaching a space elevator station](docs/elevator.jpg) | ![In orbit over a yellow world](docs/orbit.jpg) |
+| *Docking at a space elevator* | *In orbit* |
+
+## Installing
+
+1. Download `Starfield.scr` from the [Releases](../../releases) page, or
+   build it yourself (see [Building](#building)).
+2. Right-click `Starfield.scr` and choose **Install**.
+3. Pick it in **Screen Saver Settings**.
+
+Windows 10 or 11. Windows SmartScreen may warn about an unsigned program the
+first time; choose **More info → Run anyway**.
+
+To just watch it, run `Starfield.exe` (or `Starfield.scr /w`) to open it in a
+window. Esc closes it, and S saves a JPEG of the screen to your Downloads
+folder.
+
+## What you'll see
 
 - It opens with the ship docked at the hub of a rotating wheel of a space
   station, parked between an Earth-like world and its Moon, not far from
